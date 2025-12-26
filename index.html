@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Web Sitem | Hoş Geldiniz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS Gömülü Başlıyor */
+        :root {
+            --primary-color: #2d3436;
+            --accent-color: #0984e3;
+            --text-light: #636e72;
+            --bg-light: #f5f6fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2d3436 0%, #000000 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--accent-color);
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        nav {
+            background: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-color);
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--accent-color);
+            display: inline-block;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: var(--accent-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .social-links {
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            font-size: 1.5rem;
+            color: white;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+        }
+
+        /* Mobil Uyum */
+        @media (max-width: 600px) {
+            header { padding: 60px 20px; }
+            section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Merhaba, Ben Talip Kaan Akbulut</h1>
+        <p>Dijital Tasarımcı | Yazılım Geliştirici | Blogger</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#yetenekler">Yetenekler</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="hakkimda">
+            <h2>Hakkımda</h2>
+            <p>Buraya kendinle ilgili kısa bir biyografi yazabilirsin. Nelerden hoşlanırsın, nelerle uğraşırsın? Yıllardır bu sektörde çalışıyorum veya yeni öğrenmeye başladım gibi detaylar ekleyebilirsin.</p>
+        </section>
+
+        <section id="yetenekler">
+            <h2>Yetenekler</h2>
+            <div class="skills-container">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Grafik Tasarım</span>
+                <span class="skill-tag">Proje Yönetimi</span>
+            </div>
+        </section>
+
+        <section id="iletisim">
+            <h2>İletişim</h2>
+            <p>Benimle iletişime geçmek için aşağıdaki kanalları kullanabilirsiniz:</p>
+            <p style="margin-top: 15px;">
+                <strong>E-posta:</strong> <a href="mailto:merhaba@siteadresi.com" style="color: var(--accent-color);">merhaba@siteadresi.com</a>
+            </p>
+            <p><strong>Konum:</strong> Ankara, Türkiye</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 [Adın Soyadın]. Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
